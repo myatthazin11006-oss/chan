@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>flower Shop</title>
+  <link rel="stylesheet" href="home.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/eedbcd0c96.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <section id="header">
+    <div class="logo">
+      <a href="#" onclick="window.location.href='home.html';">
+        <img src="imgs/flowerlogo.png" alt="" class="imglogo" />
+      </a>
+    </div>
+
+    <div>
+      <ul id="navbar">
+        <li>
+          <a href="home.html">Home</a>
+        </li>
+
+        <li>
+          <a href="shop.html">Shop</a>
+        </li>
+
+        <li>
+          <a href="blog.html" class="active">Blog</a>
+        </li>
+
+        <li>
+          <a href="about.html">About</a>
+        </li>
+
+        <li>
+          <a href="contact.html">Contact</a>
+        </li>
+        <li>
+          <a href="cart.html">cart</a>
+        </li>
+        <div class="js-shop-quantity pro-quantity"></div>
+        <li>
+          <i id="shopbag" class="fa-sharp fa-solid fa-cart-shopping js-cart-click"></i>
+        </li>
+        <a href="#" id="close" onclick="remove()"><i class="fa-solid fa-xmark"></i></a>
+      </ul>
+    </div>
+    <div id="mobile">
+      <div class="js-shop-quantity pro-quantity"></div>
+      <i class="fa-sharp fa-solid fa-cart-shopping js-cart-click"></i>
+      <i id="bar" class="fas fa-outdent" onclick="show()"></i>
+    </div>
+  </section>
+
+  <section id="pageheader" class="blogheader">
+    <h2>#readmore</h2>
+    <p>
+      Discover beautiful flower, stunning beauty, and  Decorating
+      Inspiration!
+    </p>
+  </section>
+
+  <section id="blog">
+    <div class="blogbox">
+      <div class="blogimg">
+        <h1>13/01</h1>
+
+        <img src="imgs/v4.jpg" alt="" />
+      </div>
+
+      <div class="blogdets">
+        <h4>
+          Explore the Beauty of Fresh and Vibrant Flowers
+        </h4>
+
+        <p> Celebrate nature's elegance with our stunning collection of fresh, handpicked flowers. From radiant roses to
+          charming lilies and cheerful sunflowers, our blooms are perfect for every occasion. Whether you're looking to
+          brighten someone's day or add a touch of beauty to your space, our carefully curated arrangements bring joy
+          and color to life. Discover the magic of flowers with us! </p>
+
+        </p>
+      </div>
+
+    </div>
+    <div class="blogbox">
+      <div class="blogimg">
+        <h1>15/02</h1>
+
+        <img src="imgs/v3.jpg" alt="" />
+
+      </div>
+
+      <div class="blogdets">
+
+        <h4>Indulge in the Beauty of Handcrafted Floral Arrangements</h4>
+        <p> Immerse yourself in the world of vibrant, handcrafted floral arrangements that celebrate nature’s beauty. In
+          this blog post, we reveal the art of creating exquisite bouquets that bring together the perfect harmony of
+          colors and scents. From selecting the freshest, most vibrant flowers to arranging them into stunning
+          compositions, this guide will walk you through every step to creating a floral masterpiece that brings joy and
+          elegance to any occasion. </p>
+      </div>
+
+    </div>
+    <div class="blogbox">
+      <div class="blogimg">
+        <h1>11/03</h1>
+
+        <img src="imgs/v2.jpg" alt="" />
+      </div>
+
+      <div class="blogdets">
+  
+        <h4>Indulge in the Timeless Beauty of Fresh Floral Arrangements</h4>
+        <p> Get ready to experience the enchanting charm of nature's finest blooms, meticulously arranged to brighten
+          any space. In this blog post, we take you through the art of creating breathtaking floral arrangements that
+          captivate with their vibrant colors and delicate fragrance. From selecting the freshest flowers to perfecting
+          the balance of textures, our guide helps you create stunning displays that will bring joy and elegance to your
+          home or special occasion. </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="newslater">
+    <div class="newstxt">
+      <h4>Sign up for Newsletters</h4>
+      <p>Get E-mail updates about our latest flowers and special offers.</p>
+    </div>
+    <div class="form">
+      <input type="text" placeholder="Your E-mail Address" />
+      <button>Sign Up</button>
+    </div>
+  </section>
+
+  <footer class="section-p1">
+    <div class="col">
+      <img src="imgs/flowerlogo.png" alt="" class="footlogo" />
+      <h4>Contact</h4>
+      <p>
+        <strong>Address : </strong>Blossom Plaza, Floral Avenue, Street 45,New Delhi in
+        India.
+      </p>
+      <p><strong>Phone : </strong>+91 4678382617</p>
+      <p><strong>Hours : </strong>9:00 am - 10:00 pm</p>
+
+      <div class="follow">
+        <h4>Follow Us</h4>
+        <div class="icon">
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <h4>About</h4>
+      <a href="#">About Us</a>
+      <a href="#">Delivery Information</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Contact Us</a>
+    </div>
+
+    <div class="col">
+      <h4>My Account</h4>
+      <a href="#">SIgn In</a>
+      <a href="#">View Cart</a>
+      <a href="#">My Wishlist</a>
+      <a href="#">Track My Order</a>
+      <a href="#">Help</a>
+    </div>
+
+    <div class="col">
+      <h4>Install App</h4>
+      <p>From App Store or Google Play Store</p>
+      <img src="imgs/gp.png" alt="" class="footlogo2" />
+      <p>Secured payment Gateways</p>
+      <img src="imgs/ppay.png" alt="" class="footlogo3" />
+    </div>
+
+
+  </footer>
+
+  <script src="scripts/cart.js"></script>
+  <script src="scripts/products.js"></script>
+  <script src="home.js"></script>
+</body>
+
+</html>
